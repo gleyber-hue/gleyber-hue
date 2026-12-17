@@ -9,7 +9,7 @@
 
 Trabalho com banco de dados MySQL (phpMyAdmin) e desenvolvo páginas de backend em JavaScript integradas a aplicativo em React. Também desenvolvo sites completos com React + Vite, incluindo publicação em Cloudflare/Netlify, domínio e DNS.
 
-**Projeto em destaque:** [Site Povo Tupinambá Yberaba / Centro Cultural Cacique Kauã Poty](https://aldeiakauapoty.com.br) — site institucional com blog, galeria com mais de 260 fotos, vídeos e formulário de contato com envio direto.
+**Projeto em destaque:** [Site Povo Tupinambá Yberaba / Centro Cultural Cacique Kauã Poty](https://aldeiakauapoty.com.br) — site institucional em React + Vite publicado na Cloudflare Pages, com blog, galeria com 261 fotos, vídeos, seção de entrevistas e podcasts e formulário de contato com envio direto (EmailJS).
 
 ### Tecnologias
 
@@ -22,7 +22,18 @@ Trabalho com banco de dados MySQL (phpMyAdmin) e desenvolvo páginas de backend 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+### Competências
+
+- **Desenvolvimento:** JavaScript, React.js, HTML5, CSS3, desenvolvimento full stack e front-end, web design responsivo, Tailwind CSS, Vite
+- **Backend e dados:** MySQL, phpMyAdmin, banco de dados, MongoDB, Python
+- **Análise e sistemas:** análise de sistemas, lógica de programação, desenvolvimento de aplicativos móveis
+- **Cloud e publicação:** Cloudflare (Pages e DNS), Netlify, Amazon Web Services (AWS), domínio e hospedagem
+- **Ferramentas:** Git, GitHub
 
 ### Certificações e cursos
 
