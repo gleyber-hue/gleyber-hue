@@ -7,7 +7,7 @@
 💼 Analista de Sistemas na Udicorp (grupo Udikar/Udicorp desde 2019; na área de tecnologia desde 2022)
 🔗 [LinkedIn](https://www.linkedin.com/in/gleyber-soares)
 
-Trabalho com banco de dados MySQL (phpMyAdmin) e desenvolvo páginas de backend em JavaScript integradas a aplicativo em React. Também desenvolvo sites completos com React + Vite, incluindo publicação em Cloudflare/Netlify, domínio e DNS.
+Trabalho com banco de dados MySQL (phpMyAdmin) e desenvolvo páginas de backend em JavaScript integradas a aplicativo em React. Também desenvolvo sites completos com React + Vite, incluindo publicação em Cloudflare/Netlify, domínio e DNS. Atualmente trabalho no Projeto App Mobile da Udicorp, aplicativo para motoristas parceiros em React Native + Expo com TypeScript.
 
 **Projeto em destaque:** [Site Povo Tupinambá Yberaba / Centro Cultural Cacique Kauã Poty](https://aldeiakauapoty.com.br) — site institucional em React + Vite publicado na Cloudflare Pages, com blog, galeria com 261 fotos, vídeos, seção de entrevistas e podcasts e formulário de contato com envio direto (EmailJS).
 
@@ -29,7 +29,8 @@ Trabalho com banco de dados MySQL (phpMyAdmin) e desenvolvo páginas de backend 
 
 ### Competências
 
-- **Desenvolvimento:** JavaScript, React.js, HTML5, CSS3, desenvolvimento full stack e front-end, web design responsivo, Tailwind CSS, Vite
+- **Desenvolvimento:** JavaScript, TypeScript, React.js, HTML5, CSS3, desenvolvimento full stack e front-end, web design responsivo, Tailwind CSS, Vite
+- **Mobile:** React Native, Expo (Expo Router), Zustand, geolocalização em segundo plano, SQLite offline com fila de sincronização, WebSocket em tempo real, Axios com JWT, armazenamento seguro de sessão
 - **Backend e dados:** MySQL, phpMyAdmin, banco de dados, MongoDB, Python
 - **Análise e sistemas:** análise de sistemas, lógica de programação, desenvolvimento de aplicativos móveis
 - **Cloud e publicação:** Cloudflare (Pages e DNS), Netlify, Amazon Web Services (AWS), domínio e hospedagem
